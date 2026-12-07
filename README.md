@@ -273,6 +273,7 @@ Current & completed tasks:
 - The debug overlay draws last and owns all menu input while it is open, so it is never hidden behind the title rows and the two menus no longer respond to the same keypress.
 - Raw Input support is still open.
 - Mod support — phase 1 completed (Jacob); see `source/mod_sdk.cpp` for mod folders, archives, manifests, and module loading.
+- The startup window checks the public release repository once in the background (`[Application] CheckForUpdates`, on by default) and, when the newest release is newer than the running `d3d8.dll`, turns its update button into a link to that release. Nothing is downloaded or replaced automatically.
 - External normal maps for the HD model tier: with `[Fixes] EnemyModelDetail=2`, the wrapper loads a loose `NAB_HD\ENEMxx_N.PNG` (or `NAB_HD\DEFAULT_N.PNG`) beside the model and applies it with fixed-function bump mapping on enemy draws; no NAB edits or Tool Hazard changes are needed. `[Fixes] HdNormalMaps` (default 1) switches it off and `HdNormalMapStrength` (1-100, default 20) tunes the perturbation. Generate maps from diffuse textures or embedded TIM surfaces with `scripts/make_normal_maps.py`; see `docs/hd-normal-maps.md`.
 
 # Future
