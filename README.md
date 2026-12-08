@@ -232,13 +232,12 @@ Também tem um significado pessoal para mim, pois foi o primeiro jogo de Residen
 Current development version: **1.2**
 
 <img width="962" height="758" alt="image" src="https://github.com/user-attachments/assets/f2e5d51f-e0e3-4e08-8271-f85f2ef48407" />
- <div align="center">Custom Debug Menu for Testing</div>
+<div align="center">Custom Debug Menu for Testing</div>
 
-<img width="1100" height="758" alt="image" src="https://github.com/user-attachments/assets/26246504-a5df-497d-923f-930c5c180d58"/>
- <div align="center">Spot the new Zombie </div>
+<img width="962" height="752" alt="image" src="https://github.com/user-attachments/assets/038a9ca5-dd65-47a1-9f53-f140348dbaf0" />
+<img width="962" height="752" alt="image" src="https://github.com/user-attachments/assets/de7f31ee-8107-4075-95f1-b0cb42da0e8a" />
 
- <img width="802" height="638" alt="image" src="https://github.com/user-attachments/assets/707b9ee3-ec69-4d31-9d7f-7391f236dea3" />
- <div align="center">Completely Reworked Title screen with new options (Quit, Continue, Multiplayer...)</div>
+<div align="center">Completely Reworked Title screen with new options (Quit, Continue, Multiplayer...) and Multi language support (Arabic, Persian, English, Chinese, Japanese, Hebrew, Portoguese, Spanish, etc...</div>
 
 
 
